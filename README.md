@@ -1,55 +1,73 @@
 <h1 align="center">Oscar Sirlopu</h1>
 
-<p align="center"><b>Data Engineer · AI Engineer</b></p>
+<p align="center"><b>Data & AI Engineer · Backend in Python & TypeScript</b><br>
+Airflow · IBM Netezza · AWS · FastAPI · Node.js · MCP / LLM agents</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/oscar-sp/">LinkedIn</a> ·
   <a href="mailto:oscar.sirlopu@gmail.com">Email</a> ·
-  Lima, Perú
+  Lima, Peru
 </p>
 
-<br>
+I build data pipelines and the software that lets AI operate them safely: APIs, services and MCP servers with **permissions and verifiable guarantees**, not good faith.
 
-Construyo pipelines de datos en producción y las herramientas de IA que los operan: agentes que consultan, mantienen y vigilan un data warehouse.
+> 🇪🇸 Data & AI Engineer con backend en Python y TypeScript. Pipelines en Airflow, APIs y servidores MCP para que la IA trabaje con datos de forma segura.
 
 <table>
 <tr>
-<td valign="top" width="50%">
+<td valign="top" width="33%">
 
 **Data Engineering**
-
-- Orquestación con Airflow sobre IBM Netezza (on-prem y SaaS)
-- Migración de procedimientos a DAGs paralelos
-- Observabilidad: skew, espacio y sesiones
+- Airflow DAGs, ETL/ELT
+- Netezza on-prem & SaaS
+- Data validation & drift audits
 
 </td>
-<td valign="top" width="50%">
+<td valign="top" width="33%">
 
 **AI Engineering**
+- MCP servers for LLM agents
+- Tool calling with permission profiles
+- Semantic search over SQL code
 
-- Servidores MCP para bases de datos
-- Agentes para mantenimiento de SQL
-- Herramientas con garantías verificables
+</td>
+<td valign="top" width="33%">
+
+**Backend**
+- REST APIs (FastAPI, Node.js)
+- Background workers & collectors
+- Third-party APIs & webhooks
 
 </td>
 </tr>
 </table>
 
-### Proyectos
+### Highlights
 
-| Proyecto | Qué hace |
-|---|---|
-| [**nz-mcp**](https://github.com/Oscarsp15/nz-mcp) | Servidor MCP para que un asistente de IA consulte Netezza con permisos por perfil |
-| [**nz-workbench**](https://github.com/Oscarsp15/nz-workbench) | Mantenimiento de procedimientos con IA: búsqueda semántica y clonado PROD→DESA |
-| [**nz-monitor**](https://github.com/Oscarsp15/nz-monitor) | Observabilidad para Netezza sin cargar la base que vigila |
-| [**arqyx-mcp**](https://github.com/Oscarsp15/arqyx-mcp) | Diseño de bases de datos y arquitecturas en vivo sobre un lienzo editable |
-| [**outlook-cli**](https://github.com/Oscarsp15/outlook-cli) | Outlook desde la terminal; que nunca envía está comprobado sobre el árbol sintáctico |
+- **AI with guardrails.** [nz-mcp](https://github.com/Oscarsp15/nz-mcp) lets AI assistants query and maintain IBM Netezza behind three barriers: single-purpose tools, an SQL guard and database grants. Published on PyPI.
+- **Provable safety in a CLI.** [outlook-cli](https://github.com/Oscarsp15/outlook-cli) reads mail and writes drafts; tests on the syntax tree prove it can never send.
+- **Observability without load.** [nz-monitor](https://github.com/Oscarsp15/nz-monitor) tracks skew, space and sessions from snapshots, so it never stresses the database it watches.
+
+### Projects
+
+| Project | What it does | Why it's interesting |
+|---|---|---|
+| [**nz-mcp**](https://github.com/Oscarsp15/nz-mcp) | MCP server for IBM Netezza, on PyPI | Permission profiles (read / write / admin), ADRs for every decision |
+| [**outlook-cli**](https://github.com/Oscarsp15/outlook-cli) | Outlook from the terminal | "Never sends" is proven by tests on the syntax tree, not promised |
+| [**nz-monitor**](https://github.com/Oscarsp15/nz-monitor) | Netezza observability: skew, space, sessions | FastAPI + snapshot collector: watches the database without loading it |
+| [**nz-workbench**](https://github.com/Oscarsp15/nz-workbench) | AI-assisted stored-procedure maintenance | Local semantic search and PROD→DEV cloning with surgical edits |
+| [**arqyx-mcp**](https://github.com/Oscarsp15/arqyx-mcp) | ERD and architecture design on a live canvas | Experiment: MCP + WebSocket + React Flow |
+
+Also built (private): a web catalog with a Node.js backend, a processing worker and an HLS player that runs on legacy Smart TVs.
+
+### How I work
+
+- **Guarantees you can check.** If a tool must never do something, a test proves it.
+- **Don't load what you monitor.** Collectors read snapshots; live queries are explicit.
+- **Decisions are written down.** ADRs, tool contracts and declared limits, including what isn't detected.
 
 ### Stack
 
-| Área | Herramientas |
-|---|---|
-| **Datos** | <img src="https://skillicons.dev/icons?i=python,postgres" height="32" /> &nbsp; SQL · IBM Netezza (on-prem y SaaS) · Apache Airflow |
-| **Cloud** | <img src="https://skillicons.dev/icons?i=aws,terraform" height="32" /> &nbsp; S3 · Lambda · CloudFormation / SAM · IAM |
-| **IA** | MCP (Model Context Protocol) · Claude · agentes y búsqueda semántica |
-| **Desarrollo** | <img src="https://skillicons.dev/icons?i=ts,nodejs,fastapi,docker,linux,githubactions" height="32" /> |
+<img src="https://skillicons.dev/icons?i=python,ts,nodejs,fastapi,postgres,aws,terraform,docker,linux,githubactions" height="36" />
+
+SQL · IBM Netezza · Apache Airflow · MCP · Claude · S3 · Lambda · SAM · Cognito
