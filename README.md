@@ -1,23 +1,14 @@
-<p align="center">
-  <img src="https://github.com/thompsonemerson/thompsonemerson/raw/master/cover-thompson.png" height="200"/>
-</p>
-<hr>
-<h1 align="center">Hola<img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="30px">, Mi nombre es Oscar</h1>
-<h3 align="center">Bachiller en ing. de sistemas e informatica </h3>
-<p align="center">
-<a href="https://www.linkedin.com/in/oscar-sp/" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/linkedin.svg" alt="aksia" height="30" width="40" /></a>
+Ingeniero de datos en Perú. Trabajo con IBM Netezza, Python y Airflow, y construyo con IA las herramientas que me faltan en el día a día.
 
-## <img src="https://media.giphy.com/media/ObNTw8Uzwy6KQ/giphy.gif" width="30px">&nbsp;***Sobre mí***
-Soy Bachiller de la carrera de Ingeniería de Sistemas e Informática con una profunda pasión por la tecnología y el objetivo de contribuir en proyectos desafiantes en análisis de datos, desarrollo de software o gestión de proyectos, áreas en las que me gustaría desarrollarme profesionalmente.
+**Netezza**
 
-- 📶 Tengo conococimientos en ...
-  - Python
-  - Java
-  - Javascript
-  - SQL | NOSQL
-  - PHP
-  - Shell | batch
-- 🧑‍💻 Profunda pasión por la tecnología.
-- ✔ Soy una persona autodidacta y con un enfoque a siempre seguir mejorando.<br>
-- 🎯 Mi Objetivo es contribuir en proyectos desafiantes en análisis de datos, desarrollo de software o gestión de proyectos.
-- 📫 puedes contactarme por este medio: <a href="oscar.sirlopu@gmail.com">oscar.sirlopu@gmail.com</a>
+- [nz-mcp](https://github.com/Oscarsp15/nz-mcp): servidor MCP para que un asistente de IA consulte Netezza con permisos por perfil.
+- [nz-workbench](https://github.com/Oscarsp15/nz-workbench): mantenimiento de procedimientos: búsqueda semántica y clonado PROD→DESA con ediciones quirúrgicas.
+- [nz-monitor](https://github.com/Oscarsp15/nz-monitor): skew, espacio por base y salud de conexiones, sin cargar la base que vigila.
+
+**Otros**
+
+- [outlook-cli](https://github.com/Oscarsp15/outlook-cli): Outlook desde la terminal. Lee y deja borradores; que nunca envíe está comprobado sobre el árbol sintáctico.
+- [arqyx-mcp](https://github.com/Oscarsp15/arqyx-mcp): diseña bases de datos y arquitecturas en vivo sobre un lienzo editable.
+
+[LinkedIn](https://www.linkedin.com/in/oscar-sp/) · [Email](mailto:oscar.sirlopu@gmail.com)
