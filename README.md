@@ -1,17 +1,19 @@
 <h1 align="center">Oscar Sirlopu</h1>
 
-<p align="center"><b>Data & AI Engineer · Backend in Python & TypeScript</b><br>
-Airflow · IBM Netezza · AWS · FastAPI · Node.js · MCP / LLM agents</p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=2800&pause=1000&color=8B949E&center=true&vCenter=true&width=560&lines=Data+%26+AI+Engineer;Backend+in+Python+%26+TypeScript;MCP+servers+that+let+AI+work+with+data" alt="Data & AI Engineer" />
+</p>
+
+<p align="center">Airflow · IBM Netezza · AWS · FastAPI · Node.js · MCP / LLM agents</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/oscar-sp/">LinkedIn</a> ·
   <a href="mailto:oscar.sirlopu@gmail.com">Email</a> ·
-  Lima, Peru
+  Lima, Peru<br>
+  <b>English</b> · <a href="README.es.md">Español</a>
 </p>
 
 I build data pipelines and the software that lets AI operate them safely: APIs, services and MCP servers with **permissions and verifiable guarantees**, not good faith.
-
-> 🇪🇸 Data & AI Engineer con backend en Python y TypeScript. Pipelines en Airflow, APIs y servidores MCP para que la IA trabaje con datos de forma segura.
 
 <table>
 <tr>
